@@ -20,7 +20,7 @@ const resume = () => {
           <a
             className="underline"
             target="_blank"
-            href="https://drive.google.com/file/d/1xy9TfBQswOlV5Ygz6sRs6s9bkn4p3FOn/view"
+            href="https://drive.google.com/file/d/1rqakgrlltrAMa0sGESI0tW8v2Qah-vKa/view?usp=sharing"
           >
             view full CV in PDF
           </a>
